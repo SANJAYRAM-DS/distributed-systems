@@ -143,3 +143,23 @@ HTTP Status Codes
 | Cookie         | Session     |
 | Cache-Control  | Cache rules |
 
+mini-http-server.py -> run it - see localhost 8080
+
+Latency
+    it is the time taken for one request to complete
+    - latency = "How long does one request take
+    - latency = response end time - response start time
+
+Throughput
+    Throughput is the amount of work completed per unit time
+    - Throughput = "How much work can system handle" request/sec or mb/sec, etc
+    - Throughput = completed work / time
+
+Availability
+    it is the percentage of time a system is operational and able to serve requests successfully
+    - Probability the system is working when user needs it
+    - Availability = Uptime / TotalTime
+uptime - The amount of time the system stays operational
+
+Redundancy -> means keeping backup components so failure of one doesn't kill the system
+
