@@ -163,3 +163,61 @@ uptime - The amount of time the system stays operational
 
 Redundancy -> means keeping backup components so failure of one doesn't kill the system
 
+Fault Tolerance
+    Can system continue working even when things fail
+
+    - The ability of a system to continue operating correctly even when some components fail
+
+    - system survives failures without complete breakdown
+
+Fault Tolerance Techniques
+- Replication
+- Failover - switch backup when primary system fails
+- Retry
+- Timeout
+
+Server_restart_Simulation.py to show how the health check works a basic one
+
+Replication
+    -Having multiple copies of the same data or service across different machines
+
+Types of replication
+-Synchronous Replication
+    Primary writes data to replicas before confirming success
+-Asynchronous Replication
+    Primary confirms success immediately
+-Active-Passive Replication
+    One primary serves traffic, Replicas are standby
+-Active-Active:
+    Every replicas actively serve traffic
+
+Consistency
+    Consistency describes how fresh and synchronized data is across all replicas after an update
+
+Distributed system challenges
+-Network failures
+    happens when machines cannot communicate reliably
+    Types:
+        -Pocket loss - loss of data
+        -Network delay - message arrives lately
+        -Timeout - service waits too long
+
+-Partial failures
+    happens when some components fail while others continue working like partial system fails
+
+
+-split brain
+    happens when two or more nodes belive they are the primary leader at same time
+    Techniques to resolve
+    -Quorum
+    -consensus Algorithms
+    -Fencing Tokens
+
+Distributed system patterns(Communication Patterns)
+-Request/Response
+    a communication pattern where one service sends a request and waits for a replay
+
+-Publish/Subscribe
+    A messaging pattern where producers publish events, and consumers subscribe to receive them
+
+    sgqc
